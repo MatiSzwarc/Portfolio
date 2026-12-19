@@ -3,7 +3,7 @@
  * Adapted to match Mateusz Szwarc Portfolio
  */
 
-import { projects, bioData } from './projects-data.js';
+import { projects, bioData } from './projects-data.js?v=3';
 import { initCanvasBackground } from './canvas-bg.js';
 import { sfx } from './audio-fx.js';
 
