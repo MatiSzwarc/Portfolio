@@ -238,7 +238,7 @@ section {
    Projects Section (Full-width banners, 2 per whole screen)
    ========================================================================== */
 .projects-section {
-  padding-top: 1.25rem;
+  padding-top: 1rem;
   padding-bottom: 4rem;
   scroll-margin-top: var(--header-height);
 }
@@ -257,7 +257,7 @@ section {
   width: 50px;
   height: 3px;
   background: #ffffff;
-  margin: 0 auto 1.4rem auto;
+  margin: 0 auto 1rem auto;
   border-radius: 2px;
 }
 
@@ -267,7 +267,7 @@ section {
   align-items: center;
   flex-wrap: wrap;
   gap: 0.65rem;
-  margin-bottom: 1.75rem;
+  margin-bottom: 1.25rem;
 }
 
 .filter-btn {
@@ -302,7 +302,7 @@ section {
 .projects-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.5rem;
+  gap: 1.25rem;
 }
 
 /* Project Banner Card (full 3-column width, 2 banners fit per screen) */
@@ -313,7 +313,7 @@ section {
   overflow: hidden;
   display: grid;
   grid-template-columns: minmax(0, 52%) minmax(0, 48%);
-  height: clamp(255px, calc((100vh - var(--header-height) - 190px) / 2), 360px);
+  height: clamp(255px, calc((100vh - var(--header-height) - 180px) / 2), 340px);
   transition: all var(--transition-normal);
   position: relative;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
