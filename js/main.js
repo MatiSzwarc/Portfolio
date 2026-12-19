@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Initialize UI features
   initNavigation();
-  renderProjects('all');
+  renderProjects('unreal');
   initProjectFilters();
 });
 
@@ -119,9 +119,9 @@ function initNavigation() {
 }
 
 /* ==========================================================================
-   Projects Rendering (3-in-a-row Layout, direct links to game subpages)
+   Projects Rendering (Full-width banner layout, direct links to game subpages)
    ========================================================================== */
-function renderProjects(categoryFilter = 'all') {
+function renderProjects(categoryFilter = 'unreal') {
   const grid = document.getElementById('projects-grid');
   if (!grid) return;
 
@@ -141,7 +141,7 @@ function renderProjects(categoryFilter = 'all') {
           <img src="${project.engineIcon}" alt="${project.engine} icon" />
         </div>
         ${project.thumbnail.endsWith('.mp4')
-          ? `<video src="${project.thumbnail}" autoplay loop muted playsinline style="width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none;"></video>`
+          ? `<video src="${project.thumbnail}" autoplay loop muted playsinline></video>`
           : `<img src="${project.thumbnail}" alt="${project.title} gameplay GIF" loading="lazy" />`
         }
       </a>
@@ -152,6 +152,7 @@ function renderProjects(categoryFilter = 'all') {
         <p class="card-meta-line">${project.metaLine1}</p>
         <p class="card-meta-line">${project.metaLine2}</p>
         <p class="card-meta-line roles">${project.metaLine3}</p>
+        ${project.summary ? `<p class="card-summary">${project.summary}</p>` : ''}
         <div class="card-actions">
           <a href="${project.pageUrl}" class="btn-case-study">
             View Details
