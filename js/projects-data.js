@@ -16,7 +16,7 @@ export const projects = [
     metaLine1: "| Turn Based Combat | Fantasy |",
     metaLine2: "| One month | PC | Team Size: 8 |",
     metaLine3: "| System Designer | Animation Implementation | UI programming |",
-    itchUrl: "",
+    itchUrl: "https://futuregames.itch.io/prismofdarkness",
     isSoon: false,
     quickStats: [
       { label: "Engine", value: "Unreal Engine 5" },
