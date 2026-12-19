@@ -17,14 +17,14 @@ export const projects = [
     metaLine2: "| One month | PC | Team Size: 8 |",
     metaLine3: "| System Designer | Animation Implementation | UI programming |",
     itchUrl: "",
-    isSoon: true,
+    isSoon: false,
     quickStats: [
       { label: "Engine", value: "Unreal Engine 5" },
       { label: "Duration", value: "1 Month" },
       { label: "Team Size", value: "8 Developers" },
       { label: "Platform", value: "PC" }
     ],
-    summary: "An upcoming tactical fantasy turn-based combat game developed in Unreal Engine 5. Strategic ability timing, dynamic character animations, and intuitive tactical interface.",
+    summary: "Tactical fantasy turn-based combat game developed in Unreal Engine 5. Strategic ability timing, dynamic character animations, and intuitive tactical interface.",
     myRoles: [
       "System Designer",
       "Animation Implementation",

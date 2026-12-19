@@ -3,7 +3,7 @@
  * Adapted to match Mateusz Szwarc Portfolio
  */
 
-import { projects, bioData } from './projects-data.js';
+import { projects, bioData } from './projects-data.js?v=3';
 import { initCanvasBackground } from './canvas-bg.js';
 import { sfx } from './audio-fx.js';
 
@@ -146,12 +146,23 @@ function renderProjects(categoryFilter = 'all') {
         }
       </a>
       <div class="card-content">
+<<<<<<< Updated upstream
         <h3 class="card-title">
           <a href="${project.pageUrl}" class="card-title-link">${project.title}</a>
         </h3>
         <p class="card-meta-line">${project.metaLine1}</p>
         <p class="card-meta-line">${project.metaLine2}</p>
         <p class="card-meta-line roles">${project.metaLine3}</p>
+=======
+        <div class="card-text-col">
+          <h3 class="card-title">
+            <a href="${project.pageUrl}" class="card-title-link">${project.title}</a>
+          </h3>
+          <p class="card-meta-line">${project.metaLine1} ${project.metaLine2}</p>
+          <p class="card-meta-line roles">${project.metaLine3}</p>
+          ${project.summary ? `<p class="card-summary">${project.summary}</p>` : ''}
+        </div>
+>>>>>>> Stashed changes
         <div class="card-actions">
           <a href="${project.pageUrl}" class="btn-case-study">
             View Details

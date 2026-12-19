@@ -265,19 +265,25 @@ section {
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
+<<<<<<< Updated upstream
   gap: 0.65rem;
   margin-bottom: 1.75rem;
+=======
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+>>>>>>> Stashed changes
 }
 
 .filter-btn {
   background: rgba(255, 255, 255, 0.04);
-  border: 1px solid #034ab0;
+  border: 1.5px solid #034ab0;
   color: var(--text-secondary);
-  padding: 0.45rem 1.15rem;
+  padding: 0.72rem 2.15rem;
   border-radius: 999px;
   font-family: var(--font-display);
-  font-size: 0.82rem;
-  font-weight: 600;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
   cursor: pointer;
   transition: all var(--transition-fast);
 }
@@ -304,7 +310,11 @@ section {
   gap: 1.35rem;
 }
 
+<<<<<<< Updated upstream
 /* Project Card */
+=======
+/* Project Banner Card (full-width video/GIF on top, text bar on bottom, 2 per screen) */
+>>>>>>> Stashed changes
 .wix-card {
   background: var(--bg-card);
   border: 1px solid var#034AB0;
@@ -312,6 +322,10 @@ section {
   overflow: hidden;
   display: flex;
   flex-direction: column;
+<<<<<<< Updated upstream
+=======
+  height: clamp(300px, calc((100vh - var(--header-height) - 125px) / 2), 430px);
+>>>>>>> Stashed changes
   transition: all var(--transition-normal);
   position: relative;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
@@ -327,7 +341,12 @@ section {
 .card-media-wrap {
   position: relative;
   width: 100%;
+<<<<<<< Updated upstream
   aspect-ratio: 16 / 9;
+=======
+  flex: 1 1 auto;
+  min-height: 0;
+>>>>>>> Stashed changes
   background: #08090d;
   overflow: hidden;
   cursor: pointer;
@@ -339,12 +358,23 @@ section {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   transition: transform var(--transition-normal);
   display: block;
 }
 
+<<<<<<< Updated upstream
 .wix-card:hover .card-media-wrap img {
   transform: scale(1.04);
+=======
+.card-media-wrap > video {
+  pointer-events: none;
+}
+
+.wix-card:hover .card-media-wrap > img,
+.wix-card:hover .card-media-wrap > video {
+  transform: scale(1.03);
+>>>>>>> Stashed changes
 }
 
 /* Engine Emblem Badge */
@@ -371,22 +401,48 @@ section {
   object-fit: contain;
 }
 
-/* Card Content */
+/* Card Content (bottom info strip below video/GIF) */
 .card-content {
+<<<<<<< Updated upstream
   padding: 1.1rem 1.15rem 1.25rem 1.15rem;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
+=======
+  padding: 0.85rem 1.5rem 0.95rem 1.5rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex: 0 0 auto;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+}
+
+.card-text-col {
+  min-width: 0;
+  flex: 1 1 auto;
+>>>>>>> Stashed changes
 }
 
 .card-title {
   font-family: var(--font-display);
+<<<<<<< Updated upstream
   font-size: 1.25rem;
   font-weight: 800;
   color: #ffffff;
   margin-bottom: 0.35rem;
   letter-spacing: -0.2px;
   line-height: 1.25;
+=======
+  font-size: clamp(1.2rem, 1.8vw, 1.5rem);
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 0.2rem;
+  letter-spacing: -0.3px;
+  line-height: 1.2;
+>>>>>>> Stashed changes
 }
 
 .card-title-link {
@@ -401,20 +457,29 @@ section {
 
 .card-meta-line {
   font-family: var(--font-display);
+<<<<<<< Updated upstream
   font-size: 0.81rem;
   color: var(--text-secondary);
   font-weight: 500;
   line-height: 1.38;
   margin-bottom: 0.15rem;
+=======
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  line-height: 1.35;
+  margin-bottom: 0.1rem;
+>>>>>>> Stashed changes
   word-break: break-word;
 }
 
 .card-meta-line.roles {
   color: #e2e8f0;
   font-weight: 600;
-  margin-top: 0.25rem;
+  margin-top: 0.1rem;
 }
 
+<<<<<<< Updated upstream
 .card-actions {
   display: flex;
   align-items: center;
@@ -430,6 +495,33 @@ section {
   border: 1px solid #034ab0;
   color: #ffffff;
   padding: 0.55rem 0.9rem;
+=======
+.card-summary {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  line-height: 1.4;
+  margin-top: 0.3rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex: 0 0 auto;
+}
+
+.btn-case-study {
+  flex: 0 0 auto;
+  min-width: 155px;
+  background: rgba(3, 74, 176, 0.15);
+  border: 1px solid #034ab0;
+  color: #ffffff;
+  padding: 0.6rem 1.4rem;
+>>>>>>> Stashed changes
   border-radius: 7px;
   font-family: var(--font-display);
   font-size: 0.82rem;
@@ -1309,6 +1401,29 @@ strong, b {
 }
 
 @media (max-width: 900px) {
+<<<<<<< Updated upstream
+=======
+  .wix-card {
+    height: auto;
+  }
+  .card-media-wrap {
+    aspect-ratio: 16 / 9;
+    flex: none;
+  }
+  .card-content {
+    padding: 1rem 1.2rem 1.15rem 1.2rem;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.85rem;
+  }
+  .card-actions {
+    width: 100%;
+  }
+  .btn-case-study {
+    flex: 1;
+    min-width: 0;
+  }
+>>>>>>> Stashed changes
   .subpage-split-hero {
     grid-template-columns: 1fr;
   }
@@ -1332,8 +1447,14 @@ strong, b {
   .mobile-menu-btn {
     display: block;
   }
+<<<<<<< Updated upstream
   .projects-grid {
     grid-template-columns: 1fr;
+=======
+  .filter-btn {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.95rem;
+>>>>>>> Stashed changes
   }
   .subpage-title {
     font-size: 1.85rem;
